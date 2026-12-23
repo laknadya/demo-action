@@ -1,0 +1,9 @@
+name: Demo Action
+description: Test composite action
+
+runs:
+  using: composite
+  steps:
+    - name: Run demo
+      run: echo "Demo action works!"
+      shell: bash
